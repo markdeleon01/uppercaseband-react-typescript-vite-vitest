@@ -4,8 +4,7 @@ const getEvents = async function () {
 		'/api/events'
 	)
     if (response.status === 200) {
-        const resData = await response.json()
-        return resData    
+        return await response.json()
 	} else {
 		return null
 	}
