@@ -4,8 +4,7 @@ const getDiscography = async function () {
 		'/api/discography'
 	)
     if (response.status === 200) {
-        const resData = await response.json()
-        return resData
+        return await response.json()
 	} else {
 		return null
 	}
